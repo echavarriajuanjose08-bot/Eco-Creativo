@@ -169,95 +169,65 @@ body {
     background-color: var(--text-primary);
     transition: var(--transition);
 }
-
 /* =========================================
-   HERO SECTION
+   HERO SECTION - AJUSTE DE ESPACIADO
    ========================================= */
 .hero-section {
-    position: relative;
-    padding: 76px 0 56px;
-    text-align: center;
-    border-bottom: 1px solid var(--border-glass);
+  position: relative;
+  min-height: auto;
+  padding: 96px 0 40px; /* 96px arriba compensa el navbar fijo; ajusta a tu gusto */
+  text-align: center;
+  border-bottom: 1px solid var(--border-glass);
 }
 
 .hero-grid-bg {
-    position: absolute;
-    inset: 0;
-    background-image:
-        linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-    background-size: 42px 42px;
-    mask-image: radial-gradient(circle at center, black 40%, transparent 85%);
-    pointer-events: none;
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 42px 42px;
+  mask-image: radial-gradient(circle at center, black 40%, transparent 85%);
+  pointer-events: none;
 }
 
 .hero-content {
-    position: relative;
-    z-index: 1;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
 }
 
 .status-badge {
-    display: inline-block;
-    padding: 6px 14px;
-    border-radius: 999px;
-    background: rgba(34, 211, 238, 0.08);
-    border: 1px solid rgba(34, 211, 238, 0.25);
-    font-size: 0.85rem;
-    color: var(--text-secondary);
-    margin-bottom: 18px;
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(34, 211, 238, 0.08);
+  border: 1px solid rgba(34, 211, 238, 0.25);
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
 }
 
 .hero-section h1 {
-    font-size: clamp(2.6rem, 5vw, 4.1rem);
-    font-weight: 900;
-    letter-spacing: -0.03em;
-    margin-bottom: 14px;
-}
-
-.gradient-text {
-    background: linear-gradient(135deg, var(--accent-violet) 0%, var(--accent-cyan) 52%, var(--accent-amber) 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+  font-size: clamp(2.6rem, 5vw, 4.1rem);
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  margin: 0;
 }
 
 .hero-subtitle {
-    max-width: 680px;
-    margin: 0 auto 32px;
-    color: var(--text-secondary);
-    font-size: 1.08rem;
+  max-width: 65ch;
+  margin: 0;
 }
 
 .indice-editorial {
-    display: inline-flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 12px;
-    padding: 12px 22px;
-    font-size: 0.9rem;
+  margin-top: 8px;
+  padding: 10px 18px;
 }
-
-.mono-label {
-    font-family: var(--font-mono);
-    font-weight: 700;
-    color: var(--text-muted);
-}
-
-.indice-editorial a {
-    color: var(--text-primary);
-    text-decoration: none;
-    font-weight: 600;
-    transition: var(--transition);
-}
-
-.indice-editorial a:hover {
-    color: var(--accent-cyan);
-}
-
-.indice-editorial .sep {
-    color: rgba(255, 255, 255, 0.2);
-}
-
 /* =========================================
    SECCIONES Y MENSAJES EDITORIALES
    ========================================= */
