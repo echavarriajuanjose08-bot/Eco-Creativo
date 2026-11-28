@@ -3,74 +3,269 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Eco Creativo - Exploración Sonora</title>
+    <title>Eco Creativo // Laboratorio Visual & Sonoro</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header class="encabezado-principal">
-        <h1>Eco Creativo</h1>
-        <p>Fusión visual y sonora: del legado clásico a la vanguardia digital</p>
+    <!-- NAVEGACIÓN FIJA CON GLASSMORPHISM -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#inicio" class="brand-logo">
+                <span class="pulse-dot"></span>
+                ECO<span class="accent-cyan">_CREATIVO</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#inicio">Inicio</a>
+                <a href="#generos">Géneros</a>
+                <a href="#estructura">Enfoque</a>
+                <a href="#laboratorio">Laboratorio</a>
+                <a href="#curaduria">Curaduría</a>
+            </nav>
+        </div>
     </header>
 
-    <main class="contenedor">
-        <!-- LAS TRES TARJETAS DE ACCESO DIRECTO -->
-        <section class="grid-generos">
-            <a href="clasica.html" class="tarjeta-genero">
-                <img src="imageclas1.jpg" alt="Música Clásica">
-                <div class="info-tarjeta">
-                    <h2>Música Clásica</h2>
-                    <p>Armonía sinfónica, cuerdas y la raíz de toda composición moderna.</p>
-                    <span class="boton-explorar">Explorar galería →</span>
+    <main>
+        <!-- HERO FUTURISTA CON ÍNDICE RÁPIDO -->
+        <section id="inicio" class="hero-section">
+            <div class="hero-grid-bg"></div>
+            <div class="container hero-content">
+                <div class="status-badge">
+                    <span class="mono-tag">[SYS.AUDIO // v2.6]</span> Exploración Sonora &amp; Estética Digital
                 </div>
-            </a>
+                <h1>Eco <span class="gradient-text">Creativo</span></h1>
+                <p class="hero-subtitle">
+                    Un espacio donde la arquitectura de la música clásica, la síntesis electrónica y la improvisación del jazz convergen en una interfaz contemporánea.
+                </p>
 
-            <a href="electronica.html" class="tarjeta-genero">
-                <img src="imageselec1.jpg" alt="Música Electrónica">
-                <div class="info-tarjeta">
-                    <h2>Electrónica</h2>
-                    <p>Sintetizadores, diseño sonoro y ritmos envolventes contemporáneos.</p>
-                    <span class="boton-explorar">Explorar galería →</span>
-                </div>
-            </a>
-
-            <a href="jazz.html" class="tarjeta-genero">
-                <img src="imagesjazz1.jpg" alt="Jazz Moderno">
-                <div class="info-tarjeta">
-                    <h2>Jazz</h2>
-                    <p>Improvisación pura, neo-soul y libertad instrumental sin límites.</p>
-                    <span class="boton-explorar">Explorar galería →</span>
-                </div>
-            </a>
+                <!-- Índice Temático Enciclopédico -->
+                <nav class="indice-editorial glass-panel" aria-label="Índice de contenido">
+                    <span class="mono-label">ÍNDICE //</span>
+                    <a href="#introduccion">01. Concepto</a>
+                    <span class="sep">/</span>
+                    <a href="#generos">02. Tres Caminos</a>
+                    <span class="sep">/</span>
+                    <a href="#estructura">03. Metodología</a>
+                    <span class="sep">/</span>
+                    <a href="#laboratorio">04. Laboratorio Sonoro</a>
+                </nav>
+            </div>
         </section>
 
-        <!-- SECCIÓN DE AUDIO / LABORATORIO SONORO CON TUS VIDEOS -->
-        <section class="laboratorio-sonoro">
-            <h2>El Arte del Sonido: Selección Actual</h2>
-            <p class="subtitulo">Disfruta de propuestas modernas y de alta calidad para cada estilo.</p>
-
-            <div class="grid-reproductores">
-                <!-- Jazz Moderno -->
-                <div class="caja-audio">
-                    <h3>Jazz Moderno / Suave</h3>
-                    <p>Romantic Sax & Strings</p>
-                    <iframe width="100%" height="180" src="https://www.youtube.com/embed/wMtFaQcYVOQ" title="Jazz Moderno" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        <!-- MENSAJE INTRODUCTORIO -->
+        <section id="introduccion" class="container section-block reveal">
+            <article class="editorial-card glass-panel border-cyan">
+                <div class="card-meta">
+                    <span class="mono-tag">01 // INTRODUCCIÓN</span>
+                    <span class="reading-time">Lectura Curatorial</span>
                 </div>
+                <h2>La arquitectura del sonido en el tiempo</h2>
+                <p>
+                    La música organiza frecuencias y silencios mediante <strong>ritmo, melodía y armonía</strong>. En <strong>Eco Creativo</strong> no buscamos acumular categorías sin rumbo: nos enfocamos en tres pilares fundamentales para observar cómo dialogan la disciplina acústica, la precisión digital y la libertad expresiva.
+                </p>
+            </article>
+        </section>
 
-                <!-- Electrónica -->
-                <div class="caja-audio">
-                    <h3>Electrónica / Festival Mix</h3>
-                    <p>Arvin Trance EDM / Tomorrowland Style</p>
-                    <iframe width="100%" height="180" src="https://www.youtube.com/embed/D-PaXRCXtzE" title="Musica Electronica" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        <!-- LAS TRES TARJETAS PRINCIPALES (CON FILTRO INTERACTIVO) -->
+        <section id="generos" class="container section-block reveal">
+            <div class="section-header">
+                <div>
+                    <span class="mono-tag">02 // NÚCLEO SONORO</span>
+                    <h2>Tres Pilares Musicales</h2>
                 </div>
+                <div class="filter-controls" role="group" aria-label="Filtrar géneros">
+                    <button class="filter-btn active" data-filter="all">Todos (03)</button>
+                    <button class="filter-btn" data-filter="clasica">Clásica</button>
+                    <button class="filter-btn" data-filter="electronica">Electrónica</button>
+                    <button class="filter-btn" data-filter="jazz">Jazz</button>
+                </div>
+            </div>
 
-                <!-- Música Clásica -->
-                <div class="caja-audio">
-                    <h3>Música Clásica</h3>
-                    <p>Classical Genesis - Obras Maestras</p>
-                    <iframe width="100%" height="180" src="https://www.youtube.com/embed/TmpdoZNqQuU" title="Musica Clasica" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            <div class="generos-grid" id="generosGrid">
+                <!-- Tarjeta Clásica -->
+                <article class="genre-card glass-panel theme-violet" data-category="clasica">
+                    <div class="card-image-wrapper">
+                        <img src="imageclas1.jpg" alt="Música Clásica">
+                        <span class="genre-badge">ACÚSTICA // RAÍZ</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-index mono-tag">MOD_01</div>
+                        <h3>Música Clásica</h3>
+                        <p>Tradición orquestal, escritura formal, desarrollo polifónico y los fundamentos de la armonía occidental.</p>
+                        <div class="card-tags">
+                            <span>Melodía</span>
+                            <span>Orquesta</span>
+                            <span>Partitura</span>
+                        </div>
+                        <a href="clasica.html" class="btn-cyber violet">
+                            Explorar capítulo <span>→</span>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Tarjeta Electrónica -->
+                <article class="genre-card glass-panel theme-cyan" data-category="electronica">
+                    <div class="card-image-wrapper">
+                        <img src="imageelec1.jpg" alt="Música Electrónica">
+                        <span class="genre-badge">SÍNTESIS // PULSO</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-index mono-tag">MOD_02</div>
+                        <h3>Electrónica</h3>
+                        <p>Diseño de ondas sonoras, secuenciación digital, texturas atmosféricas y producción de estudio moderno.</p>
+                        <div class="card-tags">
+                            <span>Síntesis</span>
+                            <span>Frecuencias</span>
+                            <span>DAW</span>
+                        </div>
+                        <a href="electronica.html" class="btn-cyber cyan">
+                            Explorar capítulo <span>→</span>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Tarjeta Jazz -->
+                <article class="genre-card glass-panel theme-amber" data-category="jazz">
+                    <div class="card-image-wrapper">
+                        <img src="imagejazz1.jpg" alt="Jazz Moderno">
+                        <span class="genre-badge">SWING // DIÁLOGO</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-index mono-tag">MOD_03</div>
+                        <h3>Jazz</h3>
+                        <p>Improvisación en tiempo real, síncopa, riqueza armónica y conversación espontánea entre intérpretes.</p>
+                        <div class="card-tags">
+                            <span>Improvisación</span>
+                            <span>Swing</span>
+                            <span>Matiz</span>
+                        </div>
+                        <a href="jazz.html" class="btn-cyber amber">
+                            Explorar capítulo <span>→</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ENFOQUE DEL PROYECTO (RECORRIDO EDITORIAL) -->
+        <section id="estructura" class="container section-block reveal">
+            <div class="editorial-card glass-panel border-violet">
+                <div class="card-meta">
+                    <span class="mono-tag">03 // METODOLOGÍA EDITORIAL</span>
+                    <span class="reading-time">Estructura de Lectura</span>
+                </div>
+                <h2>Cómo se explora cada capítulo</h2>
+                <p>
+                    Cada sección interna de <strong>Eco Creativo</strong> sigue un orden enciclopédico claro para facilitar el estudio y la apreciación estética:
+                </p>
+
+                <div class="steps-grid">
+                    <div class="step-box">
+                        <span class="step-num mono-tag">PASO_01</span>
+                        <h4>Esencia &amp; Definición</h4>
+                        <p>Comprende qué define el lenguaje sonoro de cada corriente sin tecnicismos innecesarios.</p>
+                    </div>
+                    <div class="step-box">
+                        <span class="step-num mono-tag">PASO_02</span>
+                        <h4>Elementos Clave</h4>
+                        <p>Identifica los parámetros técnicos: timbre, ritmo, armonía, síntesis o improvisación.</p>
+                    </div>
+                    <div class="step-box">
+                        <span class="step-num mono-tag">PASO_03</span>
+                        <h4>Evolución &amp; Vigencia</h4>
+                        <p>Recorre su transformación histórica y cómo sigue resonando en la cultura actual.</p>
+                    </div>
                 </div>
             </div>
         </section>
+
+        <!-- LABORATORIO SONORO CON REPRODUCTORES VERIFICADOS -->
+        <section id="laboratorio" class="container section-block reveal">
+            <div class="lab-wrapper glass-panel">
+                <div class="lab-header">
+                    <div>
+                        <span class="mono-tag">04 // AUDIO_STREAM_DECK</span>
+                        <h2>Laboratorio Sonoro: Selección Actual</h2>
+                        <p>Contrasta directamente el timbre, la dinámica y el pulso entre nuestras tres líneas musicales.</p>
+                    </div>
+                    <div class="equalizer-visual" aria-hidden="true">
+                        <span></span><span></span><span></span><span></span><span></span>
+                    </div>
+                </div>
+
+                <div class="players-grid">
+                    <div class="player-card glass-inner theme-amber">
+                        <div class="player-top">
+                            <span class="mono-tag">CH_01 // JAZZ</span>
+                            <span class="status-live">READY</span>
+                        </div>
+                        <h3>Jazz Moderno / Suave</h3>
+                        <p>Romantic Sax &amp; Strings</p>
+                        <div class="iframe-container">
+                            <iframe src="https://www.youtube.com/embed/wMtFaQcYVOQ" title="Jazz Moderno" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                    </div>
+
+                    <div class="player-card glass-inner theme-cyan">
+                        <div class="player-top">
+                            <span class="mono-tag">CH_02 // ELECTRÓNICA</span>
+                            <span class="status-live">READY</span>
+                        </div>
+                        <h3>Electrónica / Festival Mix</h3>
+                        <p>Arvin Trance EDM / Tomorrowland Style</p>
+                        <div class="iframe-container">
+                            <iframe src="https://www.youtube.com/embed/D-PaXRCXtzE" title="Música Electrónica" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                    </div>
+
+                    <div class="player-card glass-inner theme-violet">
+                        <div class="player-top">
+                            <span class="mono-tag">CH_03 // CLÁSICA</span>
+                            <span class="status-live">READY</span>
+                        </div>
+                        <h3>Música Clásica</h3>
+                        <p>Classical Genesis - Obras Maestras</p>
+                        <div class="iframe-container">
+                            <iframe src="https://www.youtube.com/embed/TmpdoZNqQuU" title="Música Clásica" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NOTA FINAL DE CURADURÍA -->
+        <section id="curaduria" class="container section-block reveal">
+            <div class="curation-banner glass-panel">
+                <span class="mono-tag">NOTA_DE_CURADURÍA // SÍNTESIS</span>
+                <blockquote>
+                    "Cada género guarda una forma distinta de habitar el tiempo: lo clásico construye arquitectura, la electrónica diseña energía y el jazz conversa en el presente."
+                </blockquote>
+            </div>
+        </section>
     </main>
+
+    <!-- FOOTER TÉCNICO -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <strong>ECO_CREATIVO</strong>
+                <p>Proyecto académico y curatorial de exploración visual y sonora.</p>
+            </div>
+            <nav class="footer-links">
+                <a href="clasica.html">Clásica</a>
+                <a href="electronica.html">Electrónica</a>
+                <a href="jazz.html">Jazz</a>
+                <a href="#inicio">Subir ↑</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
